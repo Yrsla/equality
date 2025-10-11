@@ -1,0 +1,123 @@
+/* --- Reset & basic styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #2e2e2e;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    flex-direction: column; /* Allows content and footer to stack easily */
+}
+
+/* --- Navigation Bar (New) --- */
+nav {
+    background-color: #3a3a3a;
+    width: 100%;
+    max-width: 700px;
+    border-radius: 15px 15px 0 0;
+    margin-bottom: -15px; /* Overlap with card border-radius */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px 0;
+}
+
+nav ul li a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: background-color 0.3s, color 0.3s;
+    border-radius: 8px;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    background-color: #ffcc00;
+    color: #3a3a3a;
+    text-decoration: none;
+}
+
+
+/* --- Content Card --- */
+/* --- Content Card --- */
+.card {
+    background-color: #3a3a3a;
+    padding: 40px 30px;
+    border-radius: 15px;
+    max-width: 700px;
+    width: 100%;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    /* transition: transform 0.3s, box-shadow 0.3s; <-- REMOVED/DISABLED */
+}
+
+.card:hover {
+    /* transform: translateY(-5px); <-- REMOVED/DISABLED */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5); /* Changed from 12px to 8px to keep it static */
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ffcc00;
+    font-weight: normal;
+    font-size: 2.5rem;
+}
+
+h2 {
+    color: #ffcc00;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* --- Specific People Card Styling (New) --- */
+.person-card {
+    background-color: #4a4a4a;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.person-card h2 {
+    color: #ffcc00;
+    margin-top: 0;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.9rem;
+    color: #cccccc;
+    max-width: 700px;
+    width: 100%;
+}
